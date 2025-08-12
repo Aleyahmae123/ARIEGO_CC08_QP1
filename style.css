@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+header{
+    border: 2px solid black;
+    height: 15vh;
+    text-align: center;
+    margin-bottom: 10px;
+     margin: 15px;
+}
+
+nav{
+    border: 2px solid black;
+   height: 5vh;
+   margin: 15px;
+}
+
+article{
+    border: 2px solid black;
+    height: 55vh;
+    margin-top: 10px;
+    width: 80vw;
+    display: inline-block;
+    margin: 15px;
+}
+aside{
+    border: 2px solid black;
+    height: 55vh;
+    width: 30vh;
+    margin: 10px;
+    display: inline-block;
+    
+    
+}
+section{
+     border: 2px solid black;
+    width: 47vw;
+    height: 15vh;
+    display: inline-block;
+    margin-top: 5vh;
+    margin: 15px;
+     
+    
+}
+
+footer{
+    border: 2px solid black;
+    height: 15vh;
+    margin: 15px;
+    
+}
+
+
+media screen and (max-width: 600px){
+
+    aside{
+        width: 100vw;
+        height: 10vh;
+        display: block;
+    }
+    .section{
+        width: 100vw;
+        display: block;
+    }
+}
+    
